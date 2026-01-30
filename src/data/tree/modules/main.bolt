@@ -1,0 +1,82 @@
+function tree:load:
+
+    #debug
+    #---------------------------------------------
+    kill @e[type=marker]
+    kill @e[type=interaction]
+    kill @e[type=chest_minecart,tag=ui]
+    scoreboard players reset *
+    team leave @a
+    clear @a minecraft:poisonous_potato[custom_model_data={strings:["settings"]}]
+    #---------------------------------------------
+
+    function tree:.utils/scoreboard_setup
+    function tree:.utils/team_setup
+    schedule function tree:1s_timer 1s replace
+    
+    #create and load UI shulker box
+    forceload add 0 0 0 0
+    setblock 0 -64 0 yellow_shulker_box
+
+    advancement revoke @a only tree:throw_item
+    advancement revoke @a only tree:placed_block
+
+function tree:tick:
+
+    #detect new player and add to start team
+    execute as @a[team=] at @s run function tree:player_start
+
+    #detect if a player triggers join team
+    execute as @a if score @s teams >= #1 numbers run function tree:.utils/teams/join_teams
+
+    #detect if player triggers get_team_id
+    execute as @a if score @s get_team_id >= #1 numbers at @s run function tree:.utils/teams/get_team_id
+
+    #set tps for updating log charges
+    execute if score tps_Time Time > Set_tps Time run scoreboard players set tps_Time Time 0
+    execute if score tps_Time Time <= Set_tps Time run scoreboard players add tps_Time Time 1
+    
+    #run tick functions for UI
+    execute as @a run function tree:ui/player/tick
+    execute as @e[tag=ui,type=chest_minecart] run function tree:ui/minecart/tick
+
+    #detect selected tree team in minecart and run respective tree function
+    #execute if entity @a[team=start]:
+    #    at @e[nbt={Items:[{Slot:0b,id:"minecraft:oak_sapling"}]},type=chest_minecart] at @p as @p run function tree:oak/oak_create
+
+    #    as @e[nbt={Items:[{Slot:0b,id:"minecraft:birch_sapling"}]},type=chest_minecart] at @p as @p run function tree:birch/birch_tree
+
+    #    as @e[nbt={Items:[{Slot:0b,id:"minecraft:dark_oak_sapling"}]},type=chest_minecart] at @p as @p run function tree:dark_oak/dark_oak_tree
+
+    #    as @e[nbt={Items:[{Slot:0b,id:"minecraft:acacia_sapling"}]},type=chest_minecart] at @p as @p run function tree:acacia/acacia_create
+
+    #    as @e[nbt={Items:[{Slot:0b,id:"miecraft:spruce_sapling"}]},type=chest_minecart] at @p as @p run function tree:spruce/spruce_tree
+
+    #    as @e[nbt={Items:[{Slot:0b,id:"minecraft:jungle_sapling"}]},type=chest_minecart] at @p as @p run function tree:jungle/jungle_tree
+#Tree break
+
+    #oak log break
+    execute as @a[team=oak] if score oak_log_break log_break matches 1 as @e[type=marker,tag=oak_marker_Fill] at @s unless block ~ ~ ~ oak_log run kill @s
+    execute as @e[type=marker,tag=oak_marker,tag=!oak_heart] at @s unless block ~ ~ ~ oak_log run kill @s
+    
+    #birch log break
+    execute as @a[team=birch] if score birch_log_break log_break matches 1 as @e[type=marker,tag=birch_marker_Fill] at @s unless block ~ ~ ~ birch_log run kill @s
+    execute as @e[type=marker,tag=birch_marker,tag=!birch_heart] at @s unless block ~ ~ ~ birch_log run kill @s
+    
+    #dark_oak log break
+    execute as @a[team=dark_oak] if score dark_oak_log_break log_break matches 1 as @e[type=marker,tag=dark_oak_marker_Fill] at @s unless block ~ ~ ~ dark_oak_log run kill @s
+    execute as @e[type=marker,tag=dark_oak_marker,tag=!dark_oak_heart] at @s unless block ~ ~ ~ dark_oak_log run kill @s
+    
+    #acacia log break
+    execute as @a[team=acacia] if score acacia_log_break log_break matches 1 as @e[type=marker,tag=acacia_marker_Fill] at @s unless block ~ ~ ~ acacia_log run kill @s
+    execute as @e[type=marker,tag=acacia_marker,tag=!acacia_heart] at @s unless block ~ ~ ~ acacia_log run kill @s
+
+    #spruce log break
+    execute as @a[team=spruce] if score spruce_log_break log_break matches 1 as @e[type=marker,tag=spruce_marker_Fill] at @s unless block ~ ~ ~ spruce_log run kill @s
+    execute as @e[type=marker,tag=spruce_marker,tag=!spruce_heart] at @s unless block ~ ~ ~ spruce_log run kill @s
+
+    #jungle log break
+    execute as @a[team=jungle] if score jungle_log_break log_break matches 1 as @e[type=marker,tag=jungle_marker_Fill] at @s unless block ~ ~ ~ jungle_log run kill @s
+    execute as @e[type=marker,tag=jungle_marker,tag=!jungle_heart] at @s unless block ~ ~ ~ jungle_log run kill @s
+
+

@@ -1,0 +1,28 @@
+{
+    "criteria": {
+        "place_block": {
+            "trigger": "minecraft:placed_block",
+            "conditions": {
+                "location": [
+                    {
+                        "condition": "minecraft:match_tool",
+                        "predicate": {
+                            "items": "#minecraft:logs",
+                            "components": {
+                                "minecraft:custom_name": "Tree log"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "place_block"
+        ]
+    ],
+    "rewards": {
+        "function": "tree:raycast/raycast"
+    }
+}

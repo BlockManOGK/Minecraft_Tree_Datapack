@@ -1,0 +1,29 @@
+{
+    "criteria": {
+        "throw_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "player": {
+                    "type": "minecraft:player",
+                    "team": "start"
+                },
+                "slots": {
+                    "empty": {
+                        "min": 1,
+                        "max": 45
+                    }
+                },
+                "items": []
+            }
+        }
+    },
+    "requirements": [
+        [
+            "throw_item"
+        ]
+    ],
+    "rewards": {
+        "function": "tree:throw_item/thow_item",
+        "loot": []
+    }
+}

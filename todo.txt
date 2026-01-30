@@ -1,0 +1,21 @@
+
+Bugs
+    all chest minecarts are invisible
+
+    can place the barrier when in start mode // set gamemode to adventure
+
+
+todo
+    finish teams https://www.youtube.com/watch?v=R4rCHplNkEw&t=1s
+    add nether by an achievement to detect entering and leaveing the nether
+    add new dev settings menu with diolog box
+    breaking a log dosen't drop tree log
+    detect saplings
+
+
+done
+    ✓ tp back death type dosen't work
+    ✓ achievement to detect placing a log / redo log system!!!
+    ✓ detect players on start team who throw items with Advancement not tick
+    ✓ remove log breaking
+    ✓ add teams png to teams item

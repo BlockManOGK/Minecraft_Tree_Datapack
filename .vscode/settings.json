@@ -1,0 +1,21 @@
+{
+    "python.languageServer": "Pylance",
+    "[python]": {
+        "editor.tabSize": 4,
+        "editor.formatOnSave": true,
+        "editor.formatOnType": false,
+        "editor.formatOnPaste": false,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        },
+        "editor.defaultFormatter": "ms-python.black-formatter"
+    },
+    "editor.renderWhitespace": "boundary",
+    "explorer.compactFolders": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.fileNesting.enabled": false,
+    "todo-tree.tree.showCountsInTree": false,
+    "todo-tree.tree.showBadges": true,
+    "todo-tree.tree.scanMode": "workspace only",
+    "files.exclude": {}
+}

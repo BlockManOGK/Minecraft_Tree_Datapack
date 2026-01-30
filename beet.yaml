@@ -1,0 +1,10 @@
+{
+    "name": "Tree Spirit Challenge",
+    "description": "Treeeeeeeeeee",
+    "require": ["bolt", "bolt_expressions"],
+    "data_pack": { "load": ["src"] },
+    "resource_pack": { "load": ["resource_pack"] },
+    "pipeline": ["mecha"],
+    "output": "build",
+    "meta": { "bolt": { "entrypoint": ["tree:main"] } },
+}
