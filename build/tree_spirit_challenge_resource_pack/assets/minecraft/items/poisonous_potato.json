@@ -1,0 +1,26 @@
+{
+    "model": {
+        "type": "select",
+        "property": "custom_model_data",
+        "fallback": {
+            "type": "model",
+            "model": "item/poisonous_potato"
+        },
+        "cases": [
+            {
+                "when": "settings",
+                "model": {
+                    "type": "model",
+                    "model": "item/settings"
+                }
+            },
+            {
+                "when": "info",
+                "model": {
+                    "type": "model",
+                    "model": "item/info"
+                }
+            }
+        ]
+    }
+}
