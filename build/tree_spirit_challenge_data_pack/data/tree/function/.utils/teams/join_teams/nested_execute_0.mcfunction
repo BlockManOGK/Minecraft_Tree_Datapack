@@ -1,0 +1,2 @@
+execute align xyz positioned ~0.5 ~ ~0.5 run tp @s ~ ~1 ~
+function tree:acacia/acacia_join

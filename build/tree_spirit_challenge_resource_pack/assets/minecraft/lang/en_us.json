@@ -1,0 +1,4 @@
+{
+    "death.attack.lack_of_tree": "%1$s died do to lack of tree essence",
+    "death.attack.lack_of_tree.player": "%1$s died do to lack of tree essence while fighting %2$s"
+}
