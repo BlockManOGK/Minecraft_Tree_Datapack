@@ -6,7 +6,7 @@ $team join $(tree) @s
 scoreboard players enable @s get_team_id
 clear @s
 
-item replace entity @s hotbar.8 with poisonous_potato[minecraft:item_name="settings",custom_data={ui:2b},minecraft:custom_model_data={strings:["settings"]},food={nutrition:0,saturation:0,eat_seconds:111111111}]
+$item replace entity @s hotbar.8 with poisonous_potato[minecraft:item_name="settings",custom_data={ui:$(ui)},minecraft:custom_model_data={strings:["settings"]},food={nutrition:0,saturation:0,eat_seconds:111111111}]
 
 
 execute align xyz positioned ~.5 ~ ~.5 run tp @s ~ ~1 ~
@@ -15,8 +15,6 @@ fill ~ ~1 ~ ~ ~10 ~ air destroy
 
 for i in range(10):
     execute at @s positioned ~ ~i ~ run data merge entity @e[type=item,limit=1,distance=..1,sort=nearest] {Item:{components:{"minecraft:custom_name":"Tree log"}}}
-
-
 
 spawnpoint @s ~ ~ ~
 
