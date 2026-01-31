@@ -8,7 +8,7 @@ execute store result score CountJungle FloodFill if entity @e[type=minecraft:mar
 
 ##SHOW FLOOD FILL ENTITIY POSITIONS
 execute as @e[type=minecraft:marker,tag=FloodFill] at @s run function flood_fill:particle
-execute as @e[type=minecraft:marker,tag=Oak_heart] at @s run function flood_fill:particle
+execute as @e[type=minecraft:marker,tag=oak_heart] at @s run function flood_fill:particle
 execute as @e[type=minecraft:marker,tag=birch_heart] at @s run function flood_fill:particle
 execute as @e[type=minecraft:marker,tag=dark_oak_heart] at @s run function flood_fill:particle
 execute as @e[type=minecraft:marker,tag=acacia_heart] at @s run function flood_fill:particle
@@ -16,7 +16,7 @@ execute as @e[type=minecraft:marker,tag=spruce_heart] at @s run function flood_f
 execute as @e[type=minecraft:marker,tag=jungle_heart] at @s run function flood_fill:particle
 
 #SPREAD
-#execute as @e[type=minecraft:marker,tag=Oak_heart] at @s run function flood_fill:xyz/oak/spread
+#execute as @e[type=minecraft:marker,tag=oak_heart] at @s run function flood_fill:xyz/oak/spread
 #execute as @e[type=minecraft:marker,tag=birch_heart] at @s run function flood_fill:xyz/birch/spread
 #execute as @e[type=minecraft:marker,tag=dark_oak_heart] at @s run function flood_fill:xyz/dark_oak/spread
 #execute as @e[type=minecraft:marker,tag=acacia_heart] at @s run function flood_fill:xyz/acacia/spread
