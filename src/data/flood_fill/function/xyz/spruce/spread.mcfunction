@@ -11,3 +11,4 @@ execute unless entity @s[tag=DoneN,tag=N] positioned ~ ~ ~1 unless entity @e[typ
 #south
 execute unless entity @s[tag=DoneS,tag=S] positioned ~ ~ ~-1 unless entity @e[type=minecraft:marker,tag=FloodFill,distance=...3] if block ~ ~ ~ #flood_fill:spruce_flood_fill run function flood_fill:xyz/spruce/tag_s
 
+execute as @e[type=minecraft:marker,tag=spruce_marker_Fill,limit=1024,sort=random] at @s run function flood_fill:xyz/spruce/spread

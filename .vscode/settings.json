@@ -17,5 +17,8 @@
     "todo-tree.tree.showCountsInTree": false,
     "todo-tree.tree.showBadges": true,
     "todo-tree.tree.scanMode": "workspace only",
-    "files.exclude": {}
+    "files.exclude": {},
+    "files.associations": {
+        "*.bolt": "mcfunction"
+    }
 }
