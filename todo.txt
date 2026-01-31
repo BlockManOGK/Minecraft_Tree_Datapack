@@ -2,7 +2,7 @@
 Bugs
     all chest minecarts are invisible
     can place the barrier when in start mode // set gamemode to adventure
-    breaking a log dosen't drop tree log
+    
     placeing a log thats not connected and then connecting it dosen't work
 
 
@@ -14,6 +14,7 @@ todo
 
 
 done
+    ✓ breaking a log dosen't drop tree log
     ✓ tp back death type dosen't work
     ✓ achievement to detect placing a log / redo log system!!!
     ✓ detect players on start team who throw items with Advancement not tick
