@@ -1,15 +1,15 @@
 
 Bugs
     all chest minecarts are invisible
-
     can place the barrier when in start mode // set gamemode to adventure
+    breaking a log dosen't drop tree log
+    placeing a log thats not connected and then connecting it dosen't work
 
 
 todo
     finish teams https://www.youtube.com/watch?v=R4rCHplNkEw&t=1s
     add nether by an achievement to detect entering and leaveing the nether
     add new dev settings menu with diolog box
-    breaking a log dosen't drop tree log
     detect saplings
 
 
