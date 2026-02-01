@@ -2,7 +2,6 @@
     "values": [
         "tree:tick",
         "tree:.utils/tps_update",
-        "tree:.utils/death/death_tick",
         "flood_fill:tick"
     ]
 }
