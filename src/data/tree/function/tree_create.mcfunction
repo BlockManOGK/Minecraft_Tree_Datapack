@@ -22,7 +22,7 @@ $execute align xyz positioned ~.5 ~ ~.5 run summon marker ~ ~ ~ {Tags:["$(tree)_
 
 $execute align xyz positioned ~.5 ~ ~.5 run summon interaction ~ ~ ~ {width:1.0001,height:1.001,Tags:["$(tree)_heart"]}
 
-
+say hi
 execute as @s run function #bs.id:give_suid
 
 $execute as @e[type=marker,tag=$(tree)_marker,limit=1,sort=nearest] run function #bs.id:give_suid
