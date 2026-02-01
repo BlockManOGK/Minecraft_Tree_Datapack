@@ -1,7 +1,0 @@
-{
-    "values": [
-        "tree:tick",
-        "tree:.utils/tps_update",
-        "flood_fill:tick"
-    ]
-}
