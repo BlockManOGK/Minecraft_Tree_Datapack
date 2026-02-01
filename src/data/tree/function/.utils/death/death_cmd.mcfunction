@@ -21,17 +21,16 @@ execute as @a if score @s settings_keep matches 1 if score @s health matches 20:
 
 #death
 $execute if score $(type) deathType matches 1 as @a[team=$(type)] if score @s deathTime matches 0 run function tree:.utils/death/death_do
-$execute if score $(type) deathType matches 2 as @a[team=$(type)] if score @s deathTime matches 0:
-    damage @s 999 tree:lack_of_tree
-    scoreboard players reset @s deathTime
-execute if score $(type) deathType matches 3 as @a[team=$(type)] if score @s deathTime matches 0:
-    at @e[type=marker,tag=$(type)_heart] run tp @s ~ ~1 ~
-    scoreboard players reset @s deathTime
-    
-#set action bar and bar color for death timer
-execute as @a[team=$(type)] at @s unless entity @e[type=marker,tag=$(type)_marker,distance=..2.3]:
-    if score @s deathTime >  green deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color":"green"}]
-    if score @s deathTime >  red deathTime if score @s deathTime <=  green deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color": "yellow"}]
-    if score @s deathTime <=  red deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color":"red"}]
 
-execute as @a[team=$(type)] at @s if entity @e[type=marker,tag=$(type)_marker,distance=..2.3] run title @s actionbar ""
+$execute if score $(type) deathType matches 2 as @a[team=$(type)] if score @s deathTime matches 0 run damage @s 999 tree:lack_of_tree
+$execute if score $(type) deathType matches 2 as @a[team=$(type)] if score @s deathTime matches 0 run scoreboard players reset @s deathTime
+
+$execute if score $(type) deathType matches 3 as @a[team=$(type)] if score @s deathTime matches 0 at @e[type=marker,tag=$(type)_heart] run tp @s ~ ~1 ~
+$execute if score $(type) deathType matches 3 as @a[team=$(type)] if score @s deathTime matches 0 run scoreboard players reset @s deathTime
+
+#set action bar and bar color for death timer
+$execute as @a[team=$(type)] at @s unless entity @e[type=marker,tag=$(type)_marker,distance=..2.3] if score @s deathTime > green deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color":"green"}]
+$execute as @a[team=$(type)] at @s unless entity @e[type=marker,tag=$(type)_marker,distance=..2.3] if score @s deathTime > red deathTime if score @s deathTime <= green deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color": "yellow"}]
+$execute as @a[team=$(type)] at @s unless entity @e[type=marker,tag=$(type)_marker,distance=..2.3] if score @s deathTime <= red deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color":"red"}]
+
+$execute as @a[team=$(type)] at @s if entity @e[type=marker,tag=$(type)_marker,distance=..2.3] run title @s actionbar ""
