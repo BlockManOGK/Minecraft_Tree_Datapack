@@ -11,3 +11,9 @@ execute as @a[team=dark_oak] at @s unless score @s deathTime matches 0 unless en
 execute as @a[team=spruce] at @s unless score @s deathTime matches 0 unless entity @e[type=marker, tag=spruce_marker, distance=..2.3] run scoreboard players remove @s deathTime 1
 execute as @a[team=acacia] at @s unless score @s deathTime matches 0 unless entity @e[type=marker, tag=acacia_marker, distance=..2.3] run scoreboard players remove @s deathTime 1
 execute as @a[team=jungle] at @s unless score @s deathTime matches 0 unless entity @e[type=marker, tag=jungle_marker, distance=..2.3] run scoreboard players remove @s deathTime 1
+execute as @a[team=oak] run function tree:.utils/death/death_cmd {type: "oak"}
+execute as @a[team=birch] run function tree:.utils/death/death_cmd {type: "birch"}
+execute as @a[team=dark_oak] run function tree:.utils/death/death_cmd {type: "dark_oak"}
+execute as @a[team=acacia] run function tree:.utils/death/death_cmd {type: "acacia"}
+execute as @a[team=spruce] run function tree:.utils/death/death_cmd {type: "spruce"}
+execute as @a[team=jungle] run function tree:.utils/death/death_cmd {type: "jungle"}

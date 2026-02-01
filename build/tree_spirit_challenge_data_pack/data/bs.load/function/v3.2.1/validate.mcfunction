@@ -4,7 +4,7 @@ execute unless score $bs.load.patch load.status matches 1 run return 0
 execute unless data storage bs:data load.errors run return 1
 forceload add -30000000 1600
 setblock -30000000 1 1600 minecraft:air
-setblock -30000000 0 1600 minecraft:test_block[mode=log]{mode: "log", message: "\u274c [Bookshelf] Failed to load some modules due to version conflicts. Run /reload in-game for details."}
+setblock -30000000 0 1600 minecraft:test_block[mode=log]{mode: "log", message: "❌ [Bookshelf] Failed to load some modules due to version conflicts. Run /reload in-game for details."}
 setblock -30000000 1 1600 minecraft:redstone_block
 tellraw @a "BOOKSHELF\n \u2022 Version Conflict Detected\n"
 execute if data storage bs:data load.errors[{major: 1b}] run tellraw @a "\u25c7 Major Conflict: "
