@@ -18,7 +18,7 @@ execute at @s positioned ~ ~7 ~ run data merge entity @e[type=item, limit=1, dis
 execute at @s positioned ~ ~8 ~ run data merge entity @e[type=item, limit=1, distance=..1, sort=nearest] {Item: {components: {"minecraft:custom_name": "Tree log"}}}
 execute at @s positioned ~ ~9 ~ run data merge entity @e[type=item, limit=1, distance=..1, sort=nearest] {Item: {components: {"minecraft:custom_name": "Tree log"}}}
 spawnpoint @s ~ ~ ~
-$execute align xyz positioned ~.5 ~ ~.5 run summon marker ~ ~ ~ {Tags:["$(tree)_heart","$(tree)_marker"]}
-$execute align xyz positioned ~.5 ~ ~.5 run summon marker ~ ~ ~ {Tags:["$(tree)_marker_Fill","FloodFill","XYZ"]}
+$execute align xyz positioned ~.5 ~ ~.5 run summon marker ~ ~ ~ {Tags:["$(tree)_heart","$(tree)_marker","FloodFill","XYZ"]}
 $execute align xyz positioned ~.5 ~ ~.5 run summon interaction ~ ~ ~ {width:1.0001,height:1.001,Tags:["$(tree)_heart"]}
-$execute as @e[type=marker,tag=$(tree)_heart,limit=1,sort=nearest] run function #bs.id:give_suid
+execute as @s run function #bs.id:give_suid
+$execute as @e[type=marker,tag=$(tree)_marker,limit=1,sort=nearest] run function #bs.id:give_suid

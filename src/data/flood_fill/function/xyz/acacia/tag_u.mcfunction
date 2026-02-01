@@ -1,5 +1,4 @@
 #up
-summon minecraft:marker ~ ~ ~ {Tags:["acacia_marker_Fill","U","FloodFill","XYZ"]}
-summon marker ~ ~ ~ {Tags:["acacia_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags:["acacia_marker","U","FloodFill","XYZ"]}
 tag @s add DoneU
 

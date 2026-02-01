@@ -1,4 +1,3 @@
 #west
-summon minecraft:marker ~ ~ ~ {Tags:["jungle_marker_Fill","W","FloodFill","XYZ"]}
-summon marker ~ ~ ~ {Tags:["jungle_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags:["jungle_marker","W","FloodFill","XYZ"]}
 tag @s add DoneW

@@ -1,7 +1,7 @@
-$execute positioned ~1 ~ ~ run tag @e[type=marker,tag=$(tree)_marker_Fill,distance=...4] remove DoneW
-$execute positioned ~-1 ~ ~ run tag @e[type=marker,tag=$(tree)_marker_Fill,distance=...4] remove DoneE
-$execute positioned ~ ~1 ~ run tag @e[type=marker,tag=$(tree)_marker_Fill,distance=...4] remove DoneD
-$execute positioned ~ ~-1 ~ run tag @e[type=marker,tag=$(tree)_marker_Fill,distance=...4] remove DoneU
-$execute positioned ~ ~ ~1 run tag @e[type=marker,tag=$(tree)_marker_Fill,distance=...4] remove DoneS
-$execute positioned ~ ~ ~-1 run tag @e[type=marker,tag=$(tree)_marker_Fill,distance=...4] remove DoneN
+$execute positioned ~1 ~ ~ run tag @e[type=marker,tag=$(tree)_marker,distance=...4] remove DoneW
+$execute positioned ~-1 ~ ~ run tag @e[type=marker,tag=$(tree)_marker,distance=...4] remove DoneE
+$execute positioned ~ ~1 ~ run tag @e[type=marker,tag=$(tree)_marker,distance=...4] remove DoneD
+$execute positioned ~ ~-1 ~ run tag @e[type=marker,tag=$(tree)_marker,distance=...4] remove DoneU
+$execute positioned ~ ~ ~1 run tag @e[type=marker,tag=$(tree)_marker,distance=...4] remove DoneS
+$execute positioned ~ ~ ~-1 run tag @e[type=marker,tag=$(tree)_marker,distance=...4] remove DoneN
 kill @s

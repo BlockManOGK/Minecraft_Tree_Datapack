@@ -1,3 +1,2 @@
-summon minecraft:marker ~ ~ ~ {Tags: ["oak_marker_Fill", "W", "FloodFill", "XYZ"]}
-summon marker ~ ~ ~ {Tags: ["oak_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags: ["oak_marker", "W", "FloodFill", "XYZ"]}
 tag @s add DoneW

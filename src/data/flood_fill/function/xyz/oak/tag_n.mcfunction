@@ -1,4 +1,3 @@
 #north
-summon minecraft:marker ~ ~ ~ {Tags:["oak_marker_Fill","N","FloodFill","XYZ"]}
-summon marker ~ ~ ~ {Tags:["oak_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags:["oak_marker","N","FloodFill","XYZ"]}
 tag @s add DoneN

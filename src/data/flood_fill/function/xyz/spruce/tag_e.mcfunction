@@ -1,4 +1,3 @@
 #east
-summon minecraft:marker ~ ~ ~ {Tags:["spruce_marker_Fill","E","FloodFill","XYZ"]}
-summon marker ~ ~ ~ {Tags:["spruce_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags:["spruce_marker","E","FloodFill","XYZ"]}
 tag @s add DoneE

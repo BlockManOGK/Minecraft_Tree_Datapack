@@ -1,3 +1,2 @@
-summon minecraft:marker ~ ~ ~ {Tags: ["birch_marker_Fill", "D", "FloodFill", "XYZ"]}
-summon marker ~ ~ ~ {Tags: ["birch_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags: ["birch_marker", "D", "FloodFill", "XYZ"]}
 tag @s add DoneD

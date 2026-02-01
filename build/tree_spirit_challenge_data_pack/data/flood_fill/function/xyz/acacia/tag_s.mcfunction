@@ -1,3 +1,2 @@
-summon minecraft:marker ~ ~ ~ {Tags: ["acacia_marker_Fill", "S", "FloodFill", "XYZ"]}
-summon marker ~ ~ ~ {Tags: ["acacia_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags: ["acacia_marker", "S", "FloodFill", "XYZ"]}
 tag @s add DoneS

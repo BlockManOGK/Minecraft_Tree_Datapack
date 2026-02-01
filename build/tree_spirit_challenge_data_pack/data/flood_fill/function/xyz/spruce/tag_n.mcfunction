@@ -1,3 +1,2 @@
-summon minecraft:marker ~ ~ ~ {Tags: ["spruce_marker_Fill", "N", "FloodFill", "XYZ"]}
-summon marker ~ ~ ~ {Tags: ["spruce_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags: ["spruce_marker", "N", "FloodFill", "XYZ"]}
 tag @s add DoneN
