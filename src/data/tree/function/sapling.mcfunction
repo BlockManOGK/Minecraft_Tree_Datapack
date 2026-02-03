@@ -1,0 +1,35 @@
+
+$execute at @s positioned ~ ~ ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~1 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~2 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~3 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~4 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~5 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~6 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~7 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~8 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~9 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~10 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~11 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~12 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~13 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~14 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~15 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~16 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~17 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~18 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~19 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~20 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~21 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~22 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~23 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~24 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~25 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~26 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~27 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~28 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~29 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~30 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~31 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+$execute at @s positioned ~ ~32 ~ if block ~ ~ ~ #tree:$(type)_flood_fill run summon minecraft:marker ~ ~ ~ {Tags:["$(type)_marker"]}
+kill @s

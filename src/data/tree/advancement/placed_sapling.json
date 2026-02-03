@@ -1,0 +1,25 @@
+{
+    "criteria": {
+        "placed_sapling": {
+            "trigger": "minecraft:placed_block",
+            "conditions": {
+                "location": [
+                    {
+                        "condition": "minecraft:match_tool",
+                        "predicate": {
+                            "items": "#minecraft:saplings"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "placed_sapling"
+        ]
+    ],
+    "rewards": {
+        "function": "tree:raycast/sapling/raycast"
+    }
+}

@@ -1,6 +1,6 @@
 {
     "criteria": {
-        "place_block": {
+        "place_log": {
             "trigger": "minecraft:placed_block",
             "conditions": {
                 "location": [
@@ -19,10 +19,10 @@
     },
     "requirements": [
         [
-            "place_block"
+            "place_log"
         ]
     ],
     "rewards": {
-        "function": "tree:raycast/raycast"
+        "function": "tree:raycast/log/raycast"
     }
 }

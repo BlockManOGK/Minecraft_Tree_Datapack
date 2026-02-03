@@ -11,6 +11,7 @@ $item replace entity @s hotbar.8 with poisonous_potato[minecraft:item_name="sett
 
 execute align xyz positioned ~.5 ~ ~.5 run tp @s ~ ~1 ~
 $place feature $(tree)
+
 fill ~ ~1 ~ ~ ~10 ~ air destroy
 
 for i in range(10):
