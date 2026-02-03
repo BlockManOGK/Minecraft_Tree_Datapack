@@ -1,4 +1,3 @@
 #west
-summon minecraft:marker ~ ~ ~ {Tags:["dark_oak_marker_Fill","W","FloodFill","XYZ"]}
-summon marker ~ ~ ~ {Tags:["dark_oak_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags:["dark_oak_marker","W","FloodFill","XYZ"]}
 tag @s add DoneW

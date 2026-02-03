@@ -10,10 +10,11 @@ todo
     finish teams https://www.youtube.com/watch?v=R4rCHplNkEw&t=1s
     add nether by an achievement to detect entering and leaveing the nether
     add new dev settings menu with diolog box
-    detect saplings
+
 
 
 done
+    ✓ detect saplings
     ✓ breaking a log dosen't drop tree log
     ✓ tp back death type dosen't work
     ✓ achievement to detect placing a log / redo log system!!!

@@ -1,4 +1,3 @@
 #west
-summon minecraft:marker ~ ~ ~ {Tags:["birch_marker_Fill","W","FloodFill","XYZ"]}
-summon marker ~ ~ ~ {Tags:["birch_marker"]}
+summon minecraft:marker ~ ~ ~ {Tags:["birch_marker","W","FloodFill","XYZ"]}
 tag @s add DoneW

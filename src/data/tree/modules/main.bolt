@@ -40,23 +40,25 @@ function tree:tick:
     execute as @a run function tree:ui/player/tick
     execute as @e[tag=ui,type=chest_minecart] run function tree:ui/minecart/tick
 
+    
+
 #Tree break
 
     #oak log break
-    execute as @e[type=marker,tag=oak_marker,tag=!oak_heart] at @s unless block ~ ~ ~ oak_log run function tree:break_block
+    execute as @e[type=marker,tag=oak_marker,tag=!oak_heart] at @s unless block ~ ~ ~ #tree:oak_flood_fill run function tree:break_block
     
     #birch log break
-    execute as @e[type=marker,tag=birch_marker,tag=!birch_heart] at @s unless block ~ ~ ~ birch_log run function tree:break_block
+    execute as @e[type=marker,tag=birch_marker,tag=!birch_heart] at @s unless block ~ ~ ~ #tree:birch_flood_fill run function tree:break_block
     
     #dark_oak log break
-    execute as @e[type=marker,tag=dark_oak_marker,tag=!dark_oak_heart] at @s unless block ~ ~ ~ dark_oak_log run function tree:break_block
+    execute as @e[type=marker,tag=dark_oak_marker,tag=!dark_oak_heart] at @s unless block ~ ~ ~ #tree:dark_oak_flood_fill run function tree:break_block
     
     #acacia log break
-    execute as @e[type=marker,tag=acacia_marker,tag=!acacia_heart] at @s unless block ~ ~ ~ acacia_log run function tree:break_block
+    execute as @e[type=marker,tag=acacia_marker,tag=!acacia_heart] at @s unless block ~ ~ ~ #tree:acacia_flood_fill run function tree:break_block
 
     #spruce log break
-    execute as @e[type=marker,tag=spruce_marker,tag=!spruce_heart] at @s unless block ~ ~ ~ spruce_log run function tree:break_block
+    execute as @e[type=marker,tag=spruce_marker,tag=!spruce_heart] at @s unless block ~ ~ ~ #tree:spruce_flood_fill run function tree:break_block
 
     #jungle log break
-    execute as @e[type=marker,tag=jungle_marker,tag=!jungle_heart] at @s unless block ~ ~ ~ jungle_log run function tree:break_block
+    execute as @e[type=marker,tag=jungle_marker,tag=!jungle_heart] at @s unless block ~ ~ ~ #tree:jungle_flood_fill run function tree:break_block
 
