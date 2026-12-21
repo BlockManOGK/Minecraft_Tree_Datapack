@@ -24,7 +24,7 @@ function tree:load:
 function tree:tick:
 
     #detect new player and add to start team
-    execute as @n[team=] at @s run function tree:player_start
+    execute as @n[type=minecraft:player,team=] at @s run function tree:player_start
 
     #detect if a player triggers join team
     execute as @a if score @s teams >= #1 numbers run function tree:.utils/teams/join_teams

@@ -1,3 +1,4 @@
+
 #summon the ui minecart stack
 execute at @p run summon item_display ~ ~ ~ {view_range:0f,width:0f,height:0f,teleport_duration:0,Tags:["ui","new"],Passengers:[{id:"minecraft:chest_minecart",Invulnerable:1b,Tags:["ui","new"],CustomName:'',CustomDisplayTile:1b,DisplayState:{Name:"minecraft:barrier"},Passengers:[{id:"minecraft:marker",Tags:["ui","new"]}]}]}
 

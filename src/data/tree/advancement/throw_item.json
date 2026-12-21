@@ -20,11 +20,6 @@
             }
         }
     },
-    "requirements": [
-        [
-            "throw_item"
-        ]
-    ],
     "rewards": {
         "function": "tree:throw_item/throw_item",
         "loot": []

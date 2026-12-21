@@ -1,6 +1,5 @@
 
 Bugs
-    all chest minecarts are invisible
     can place the barrier when in start mode // set gamemode to adventure
     saplings only places markers directly up will not work for big oak trees
     placeing a log thats not connected and then connecting it dosen't work
