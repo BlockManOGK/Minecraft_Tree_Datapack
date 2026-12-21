@@ -1,3 +1,7 @@
+# This function is a timer that runs every second to check if players are near their 
+# respective tree markers and updates their deathTime score accordingly.
+# It also handles the sapling spread for each tree type.
+
 schedule function tree:1s_timer 1s replace
 
 execute as @a[team=oak] at @s if entity @e[type=marker,tag=oak_marker,distance=..2.3] run scoreboard players operation @s deathTime = death Time

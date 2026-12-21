@@ -1,5 +1,5 @@
+#Create a new birch heart without a tree
 team join birch @s
-
 
 tp @s ~ ~1 ~
 execute at @s run setblock ~ ~-1 ~ birch_log

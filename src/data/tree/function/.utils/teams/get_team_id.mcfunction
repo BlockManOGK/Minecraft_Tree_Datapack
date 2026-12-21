@@ -1,3 +1,5 @@
+#get the team ID of the heart the player is standing near and display it in chat
+
 scoreboard players reset @s get_team_id
 scoreboard players enable @s get_team_id
 

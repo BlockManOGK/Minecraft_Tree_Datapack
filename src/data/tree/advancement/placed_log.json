@@ -3,17 +3,15 @@
         "place_log": {
             "trigger": "minecraft:placed_block",
             "conditions": {
-                "location": [
-                    {
-                        "condition": "minecraft:match_tool",
-                        "predicate": {
-                            "items": "#minecraft:logs",
-                            "components": {
-                                "minecraft:custom_name": "Tree log"
-                            }
+                "location": {
+                    "type": "minecraft:match_tool",
+                    "predicate": {
+                        "items": "#minecraft:logs",
+                        "components": {
+                            "minecraft:custom_name": "Tree log"
                         }
                     }
-                ]
+                }
             }
         }
     },

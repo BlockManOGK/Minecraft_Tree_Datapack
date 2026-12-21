@@ -1,10 +1,10 @@
-
-
+# This function handles items being thrown by the player on the start team.
+# Kill any dropped items
 execute at @s run kill @e[nbt={Item:{components:{"minecraft:item_model":"minecraft:air"}}},distance=..2,type=item]
 execute at @s run kill @e[nbt={Item:{components:{"minecraft:custom_model_data":{strings:["blank"]}}}},distance=..2,type=item]
 execute at @s run kill @e[nbt={Item:{components:{"minecraft:custom_model_data":{strings:["settings"]}}}},distance=..2,type=item]
 
-item replace entity @s inventory.0 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
+#inventory 1 to 27 and replace with blank barrier
 item replace entity @s inventory.1 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
 item replace entity @s inventory.2 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
 item replace entity @s inventory.3 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
@@ -31,15 +31,14 @@ item replace entity @s inventory.23 with minecraft:barrier[minecraft:custom_mode
 item replace entity @s inventory.24 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
 item replace entity @s inventory.25 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
 item replace entity @s inventory.26 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
-item replace entity @s hotbar.0 with minecraft:barrier[minecraft:item_model="air",minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
-item replace entity @s hotbar.1 with minecraft:barrier[minecraft:item_model="air",minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
-item replace entity @s hotbar.2 with minecraft:barrier[minecraft:item_model="air",minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
-item replace entity @s hotbar.3 with minecraft:barrier[minecraft:item_model="air",minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
-item replace entity @s hotbar.4 with poisonous_potato[custom_data={ui:1b},minecraft:item_name="MENU",minecraft:rarity=rare,minecraft:custom_model_data={strings:["settings"]}]
-item replace entity @s hotbar.5 with minecraft:barrier[minecraft:item_model="air",minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
-item replace entity @s hotbar.6 with minecraft:barrier[minecraft:item_model="air",minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
-item replace entity @s hotbar.7 with minecraft:barrier[minecraft:item_model="air",minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
-item replace entity @s hotbar.8 with minecraft:barrier[minecraft:item_model="air",minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
 
-    
-schedule function tree:throw_item/thow_item_reset 1t
+# hotbar slots replace with blank barrier except for slot 4 which is the menu item
+item replace entity @s hotbar.0 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
+item replace entity @s hotbar.1 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
+item replace entity @s hotbar.2 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
+item replace entity @s hotbar.3 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
+item replace entity @s hotbar.4 with poisonous_potato[custom_data={ui:1b},minecraft:item_name="MENU",minecraft:rarity=rare,minecraft:custom_model_data={strings:["settings"]}]
+item replace entity @s hotbar.5 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
+item replace entity @s hotbar.6 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
+item replace entity @s hotbar.7 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]
+item replace entity @s hotbar.8 with minecraft:barrier[minecraft:custom_model_data={strings:["blank"]},minecraft:custom_name="",minecraft:tooltip_display={hide_tooltip:1}]

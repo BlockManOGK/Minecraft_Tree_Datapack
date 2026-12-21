@@ -1,3 +1,5 @@
+# Deletes any marker that is not connected to the heart marker.
+
 
 $execute as @e[type=marker,tag=$(tree)_marker,tag=E] at @s unless entity @e[type=marker,distance=...1,tag=$(tree)_heart] positioned ~1 ~ ~ unless entity @e[type=marker,distance=...3,tag=$(tree)_marker,tag=!W] run kill @s
 $execute as @e[type=marker,tag=$(tree)_marker,tag=W] at @s unless entity @e[type=marker,distance=...1,tag=$(tree)_heart] positioned ~-1 ~ ~ unless entity @e[type=marker,distance=...3,tag=$(tree)_marker,tag=!E] run kill @s

@@ -1,5 +1,5 @@
+#Create a new spruce heart without a tree
 team join spruce @s
-
 
 tp @s ~ ~1 ~
 execute at @s run setblock ~ ~-1 ~ spruce_log

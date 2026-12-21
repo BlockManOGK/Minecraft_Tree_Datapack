@@ -1,5 +1,5 @@
+#Create a new dark_oak heart without a tree
 team join dark_oak @s
-
 
 tp @s ~ ~1 ~
 execute at @s run setblock ~ ~-1 ~ dark_oak_log

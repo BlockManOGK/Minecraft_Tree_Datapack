@@ -1,5 +1,5 @@
+#Create a new acacia heart without a tree
 team join acacia @s
-
 
 tp @s ~ ~1 ~
 execute at @s setblock ~ ~-1 ~ acacia_log

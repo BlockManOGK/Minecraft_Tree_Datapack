@@ -1,5 +1,5 @@
+#Create a new oak heart without a tree
 team join oak @s
-
 
 tp @s ~ ~1 ~
 execute at @s run setblock ~ ~-1 ~ oak_log
