@@ -44,22 +44,22 @@ function tree:tick:
 #Tree break
 #Detect if a player breaks a log and run the break block function for that tree type
     #oak log break
-    execute as @e[type=marker,tag=oak_marker,tag=!oak_heart] at @s unless block ~ ~ ~ #tree:oak_flood_fill run function tree:break_block
+    execute as @e[type=marker,tag=oak_marker,tag=!oak_heart] at @s unless block ~ ~ ~ #tree:oak_flood_fill run function tree:break_block/item_drop
     
     #birch log break
-    execute as @e[type=marker,tag=birch_marker,tag=!birch_heart] at @s unless block ~ ~ ~ #tree:birch_flood_fill run function tree:break_block
+    execute as @e[type=marker,tag=birch_marker,tag=!birch_heart] at @s unless block ~ ~ ~ #tree:birch_flood_fill run function tree:break_block/item_drop
     
     #dark_oak log break
-    execute as @e[type=marker,tag=dark_oak_marker,tag=!dark_oak_heart] at @s unless block ~ ~ ~ #tree:dark_oak_flood_fill run function tree:break_block
+    execute as @e[type=marker,tag=dark_oak_marker,tag=!dark_oak_heart] at @s unless block ~ ~ ~ #tree:dark_oak_flood_fill run function tree:break_block/item_drop
     
     #acacia log break
-    execute as @e[type=marker,tag=acacia_marker,tag=!acacia_heart] at @s unless block ~ ~ ~ #tree:acacia_flood_fill run function tree:break_block
+    execute as @e[type=marker,tag=acacia_marker,tag=!acacia_heart] at @s unless block ~ ~ ~ #tree:acacia_flood_fill run function tree:break_block/item_drop
 
     #spruce log break
-    execute as @e[type=marker,tag=spruce_marker,tag=!spruce_heart] at @s unless block ~ ~ ~ #tree:spruce_flood_fill run function tree:break_block
+    execute as @e[type=marker,tag=spruce_marker,tag=!spruce_heart] at @s unless block ~ ~ ~ #tree:spruce_flood_fill run function tree:break_block/item_drop
 
     #jungle log break
-    execute as @e[type=marker,tag=jungle_marker,tag=!jungle_heart] at @s unless block ~ ~ ~ #tree:jungle_flood_fill run function tree:break_block
+    execute as @e[type=marker,tag=jungle_marker,tag=!jungle_heart] at @s unless block ~ ~ ~ #tree:jungle_flood_fill run function tree:break_block/item_drop
 
     #Remove team log markers after their blocks are removed
     execute as @e[type=marker,tag=tree_save_marker,tag=!tree_heart] at @s unless block ~ ~ ~ #minecraft:logs run kill @s

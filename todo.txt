@@ -6,13 +6,13 @@ Bugs
 
 
 todo
-    finish teams https://www.youtube.com/watch?v=R4rCHplNkEw.  idk what this means
     add nether heart spawning
     add new dev settings menu with diolog box
 
 
 
 done
+    ✓ finish teams https://www.youtube.com/watch?v=R4rCHplNkEw.
     ✓ detect saplings
     ✓ breaking a log dosen't drop tree log
     ✓ tp back death type dosen't work
