@@ -3,6 +3,8 @@
 kill @e[type=marker]
 kill @e[type=interaction]
 kill @e[type=chest_minecart,tag=ui]
+execute at @e[type=block_display] run setblock ~ ~ ~ air
+kill @e[type=block_display]
 scoreboard players reset *
 function tree:.utils/scoreboard_setup
 team leave @a

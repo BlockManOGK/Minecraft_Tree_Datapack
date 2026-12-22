@@ -64,3 +64,5 @@ function tree:tick:
     #Remove team log markers after their blocks are removed
     execute as @e[type=marker,tag=tree_save_marker,tag=!tree_heart] at @s unless block ~ ~ ~ #minecraft:logs run kill @s
 
+    function tree:.utils/tps_update
+
