@@ -2,6 +2,7 @@
 
 #reset players
 team join start @s
+scoreboard players reset @s treeTeam
 clear @s
 
 #inventory 1 to 27 and replace with blank barrier

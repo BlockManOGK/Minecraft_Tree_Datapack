@@ -3,6 +3,7 @@ scoreboard players operation $id.suid bs.in = @s teams
 
 #find the tree type of the team the player chose to join
 execute at @e[predicate=bs.id:suid_equal,limit=1]:
+    scoreboard players operation @s treeTeam = @s teams
 
     execute if entity @e[distance=...1,type=marker,tag=acacia_heart]:
         align xyz positioned ~.5 ~ ~.5 run tp @s ~ ~1 ~
