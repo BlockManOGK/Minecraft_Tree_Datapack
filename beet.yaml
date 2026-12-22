@@ -2,8 +2,16 @@
     "name": "Tree Spirit Challenge",
     "description": "Treeeeeeeeeee",
     "require": ["bolt", "bolt_expressions"],
-    "data_pack": { "load": ["src"] },
-    "resource_pack": { "load": ["resource_pack"] },
+    "data_pack": {
+        "load": ["src"],
+        "min_format": [121, 0],
+        "max_format": [121, 0]
+    },
+    "resource_pack": {
+        "load": ["resource_pack"],
+        "min_format": [97, 1],
+        "max_format": [97, 1]
+    },
     "pipeline": ["mecha"],
     "output": "build",
     "meta": { "bolt": { "entrypoint": ["tree:main"] } },

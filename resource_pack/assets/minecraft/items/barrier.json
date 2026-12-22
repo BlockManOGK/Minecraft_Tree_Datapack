@@ -13,6 +13,13 @@
                     "type": "model",
                     "model": "item/blank"
                 }
+            },
+            {
+                "when": "empty",
+                "model": {
+                    "type": "model",
+                    "model": "item/empty"
+                }
             }
         ]
     }

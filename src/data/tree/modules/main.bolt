@@ -24,7 +24,7 @@ function tree:load:
 function tree:tick:
 
     #detect new player and add to start team
-    execute as @a[team=] at @s run function tree:player_start
+    execute as @n[type=minecraft:player,team=] at @s run function tree:player_start
 
     #detect if a player triggers join team
     execute as @a if score @s teams >= #1 numbers run function tree:.utils/teams/join_teams
@@ -40,10 +40,9 @@ function tree:tick:
     execute as @a run function tree:ui/player/tick
     execute as @e[tag=ui,type=chest_minecart] run function tree:ui/minecart/tick
 
-    
 
 #Tree break
-
+#Detect if a player breaks a log and run the break block function for that tree type
     #oak log break
     execute as @e[type=marker,tag=oak_marker,tag=!oak_heart] at @s unless block ~ ~ ~ #tree:oak_flood_fill run function tree:break_block
     
@@ -61,4 +60,9 @@ function tree:tick:
 
     #jungle log break
     execute as @e[type=marker,tag=jungle_marker,tag=!jungle_heart] at @s unless block ~ ~ ~ #tree:jungle_flood_fill run function tree:break_block
+
+    #Remove team log markers after their blocks are removed
+    execute as @e[type=marker,tag=tree_save_marker,tag=!tree_heart] at @s unless block ~ ~ ~ #minecraft:logs run kill @s
+
+    function tree:.utils/tps_update
 

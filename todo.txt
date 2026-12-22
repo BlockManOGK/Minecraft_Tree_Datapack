@@ -1,14 +1,13 @@
 
 Bugs
-    all chest minecarts are invisible
     can place the barrier when in start mode // set gamemode to adventure
-    
+    saplings only places markers directly up will not work for big oak trees
     placeing a log thats not connected and then connecting it dosen't work
 
 
 todo
-    finish teams https://www.youtube.com/watch?v=R4rCHplNkEw&t=1s
-    add nether by an achievement to detect entering and leaveing the nether
+    finish teams https://www.youtube.com/watch?v=R4rCHplNkEw.  idk what this means
+    add nether heart spawning
     add new dev settings menu with diolog box
 
 
