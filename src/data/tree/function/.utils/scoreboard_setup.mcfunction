@@ -11,6 +11,7 @@ scoreboard objectives add settings_keep deathCount
 scoreboard objectives add health health
 scoreboard objectives add isOpped dummy
 scoreboard objectives add teams trigger
+scoreboard objectives add treeTeam dummy
 scoreboard objectives add get_team_id trigger
 scoreboard objectives add bs.in dummy
 scoreboard objectives add bs.id dummy

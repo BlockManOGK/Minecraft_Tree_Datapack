@@ -24,8 +24,13 @@ for i in range(10):
 spawnpoint @s ~ ~ ~
 
 # create heart marker and give it a unique ID
-$execute align xyz positioned ~.5 ~ ~.5 run summon marker ~ ~ ~ {Tags:["$(tree)_heart","$(tree)_marker","FloodFill","XYZ"]}
-$execute align xyz positioned ~.5 ~ ~.5 run summon interaction ~ ~ ~ {width:1.0001,height:1.001,Tags:["$(tree)_heart"]}
+setblock ~ ~ ~ minecraft:barrier
+$execute align xyz positioned ~.5 ~.5 ~.5 run summon marker ~ ~ ~ {Tags:["$(tree)_heart","tree_heart","$(tree)_marker","tree_save_marker","tree_connected","FloodFill","XYZ"]}
+$execute align xyz positioned ~ ~ ~ run summon block_display ~ ~ ~ {block_state:{id:$(tree)_log},width:1,height:1,Tags:["$(tree)_heart"]}
 execute as @s run function #bs.id:give_suid
 $execute as @e[type=marker,tag=$(tree)_marker,limit=1,sort=nearest] run function #bs.id:give_suid
+$scoreboard players operation @s treeTeam = @e[type=marker,tag=$(tree)_heart,limit=1,sort=nearest] bs.id
+
+
+
 

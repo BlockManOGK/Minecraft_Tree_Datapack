@@ -4,20 +4,12 @@
 
 schedule function tree:1s_timer 1s replace
 
-execute as @a[team=oak] at @s if entity @e[type=marker,tag=oak_marker,distance=..2.3] run scoreboard players operation @s deathTime = death Time
-execute as @a[team=birch] at @s if entity @e[type=marker,tag=birch_marker,distance=..2.3] run scoreboard players operation @s deathTime = death Time
-execute as @a[team=dark_oak] at @s if entity @e[type=marker,tag=dark_oak_marker,distance=..2.3] run scoreboard players operation @s deathTime = death Time
-execute as @a[team=spruce] at @s if entity @e[type=marker,tag=spruce_marker,distance=..2.3] run scoreboard players operation @s deathTime = death Time
-execute as @a[team=acacia] at @s if entity @e[type=marker,tag=acacia_marker,distance=..2.3] run scoreboard players operation @s deathTime = death Time
-execute as @a[team=jungle] at @s if entity @e[type=marker,tag=jungle_marker,distance=..2.3] run scoreboard players operation @s deathTime = death Time
-
-
-execute as @a[team=oak] at @s unless score @s deathTime matches 0 unless entity @e[type=marker,tag=oak_marker,distance=..2.3] run scoreboard players remove @s deathTime 1
-execute as @a[team=birch] at @s unless score @s deathTime matches 0 unless entity @e[type=marker,tag=birch_marker,distance=..2.3] run scoreboard players remove @s deathTime 1
-execute as @a[team=dark_oak] at @s unless score @s deathTime matches 0 unless entity @e[type=marker,tag=dark_oak_marker,distance=..2.3] run scoreboard players remove @s deathTime 1
-execute as @a[team=spruce] at @s unless score @s deathTime matches 0 unless entity @e[type=marker,tag=spruce_marker,distance=..2.3] run scoreboard players remove @s deathTime 1
-execute as @a[team=acacia] at @s unless score @s deathTime matches 0 unless entity @e[type=marker,tag=acacia_marker,distance=..2.3] run scoreboard players remove @s deathTime 1
-execute as @a[team=jungle] at @s unless score @s deathTime matches 0 unless entity @e[type=marker,tag=jungle_marker,distance=..2.3] run scoreboard players remove @s deathTime 1
+execute as @a[team=oak] at @s run function tree:.utils/update_tree_team
+execute as @a[team=birch] at @s run function tree:.utils/update_tree_team
+execute as @a[team=dark_oak] at @s run function tree:.utils/update_tree_team
+execute as @a[team=spruce] at @s run function tree:.utils/update_tree_team
+execute as @a[team=acacia] at @s run function tree:.utils/update_tree_team
+execute as @a[team=jungle] at @s run function tree:.utils/update_tree_team
 
 
 execute as @a[team=oak] run function tree:.utils/death/death_cmd {type:oak}
