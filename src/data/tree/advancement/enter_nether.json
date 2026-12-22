@@ -1,0 +1,14 @@
+{
+    "criteria": {
+        "enter_nether": {
+            "trigger": "minecraft:changed_dimension",
+            "conditions": {
+                "from": "minecraft:overworld",
+                "to": "minecraft:the_nether"
+            }
+        }
+    },
+    "rewards": {
+        "function": "tree:portals/portal_start"
+    }
+}

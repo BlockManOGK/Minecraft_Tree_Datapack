@@ -6,8 +6,8 @@ Bugs
 
 
 todo
-    finish teams https://www.youtube.com/watch?v=R4rCHplNkEw&t=1s
-    add nether by an achievement to detect entering and leaveing the nether
+    finish teams https://www.youtube.com/watch?v=R4rCHplNkEw.  idk what this means
+    add nether heart spawning
     add new dev settings menu with diolog box
 
 
