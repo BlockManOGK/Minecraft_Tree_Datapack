@@ -31,8 +31,8 @@ data modify storage ui mask set value \
 "tooltip_display":{hide_tooltip:1},"minecraft:custom_data":{ui_item:{empty:1b}}}}, \
 {Slot:15b,id:"minecraft:barrier","components":{"minecraft:custom_model_data":{strings:["blank"]},"minecraft:custom_name":"", \
 "tooltip_display":{hide_tooltip:1},"minecraft:custom_data":{ui_item:{empty:1b}}}}, \
-{Slot:16b,id:"minecraft:barrier","components":{"minecraft:custom_model_data":{strings:["blank"]},"minecraft:custom_name":"", \
-"tooltip_display":{hide_tooltip:1},"minecraft:custom_data":{ui_item:{empty:1b}}}}, \
+{Slot:16b,id:"minecraft:structure_void","components":{"minecraft:custom_name":'Dev Settings' \
+,"minecraft:rarity":'uncommon',"minecraft:custom_data":{ui_item:{cmd:"function tree:ui/menu/settings/dev/open"}}}}, \
 {Slot:17b,id:"minecraft:barrier","components":{"minecraft:custom_model_data":{strings:["blank"]},"minecraft:custom_name":"", \
 "tooltip_display":{hide_tooltip:1},"minecraft:custom_data":{ui_item:{empty:1b}}}}, \
 {Slot:18b,id:"minecraft:barrier","components":{"minecraft:custom_model_data":{strings:["blank"]},"minecraft:custom_name":"", \

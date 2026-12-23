@@ -7,11 +7,10 @@ Bugs
 
 todo
     add nether heart spawning
-    add new dev settings menu with diolog box
-
 
 
 done
+    ✓ add dev settings menu with dialog box and test heart buttons
     ✓ finish teams https://www.youtube.com/watch?v=R4rCHplNkEw.
     ✓ detect saplings
     ✓ breaking a log dosen't drop tree log
