@@ -24,11 +24,11 @@ scoreboard objectives add raycast dummy
 execute unless score Set_tps Time matches 12 run scoreboard players set Set_tps Time 12
 execute unless score tps_Time Time matches 0 run scoreboard players set tps_Time Time 0
 execute unless score MaxEntities FloodFill matches 3000 run scoreboard players set MaxEntities FloodFill 3000
-execute unless score death Time matches 8 run scoreboard players set death Time 8
+execute unless score death Time matches 4 run scoreboard players set death Time 4
 execute unless score #0 Time matches 0 run scoreboard players set #0 Time 0
 execute unless score #1 Time matches 1 run scoreboard players set #1 Time 1
-execute unless score red deathTime matches 3 run scoreboard players set red deathTime 3
-execute unless score green deathTime matches 5 run scoreboard players set green deathTime 5
+execute unless score red deathTime matches 1 run scoreboard players set red deathTime 1
+execute unless score green deathTime matches 2 run scoreboard players set green deathTime 2
 execute unless score #1 log_break matches 1 run scoreboard players set #1 log_break 1
 execute unless score #1 deathType matches 1 run scoreboard players set #1 deathType 1
 execute unless score count teams matches 1 run scoreboard players set count teams 1

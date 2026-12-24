@@ -33,9 +33,10 @@ $execute if score $(type) deathType matches 3 if score @s deathTime matches 0 at
 $execute if score $(type) deathType matches 3 if score @s deathTime matches 0 run scoreboard players reset @s deathTime
 
 #display action for death timer
-execute at @s unless entity @e[type=marker,tag=tree_save_marker,tag=tree_connected,predicate=bs.id:suid_equal,distance=..2.3] if score @s deathTime > green deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color":"green"}]
-execute at @s unless entity @e[type=marker,tag=tree_save_marker,tag=tree_connected,predicate=bs.id:suid_equal,distance=..2.3] if score @s deathTime > red deathTime if score @s deathTime <= green deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color": "yellow"}]
-execute at @s unless entity @e[type=marker,tag=tree_save_marker,tag=tree_connected,predicate=bs.id:suid_equal,distance=..2.3] if score @s deathTime <= red deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color":"red"}]
+execute at @s unless entity @e[type=marker,tag=tree_save_marker,tag=tree_connected,predicate=bs.id:suid_equal,distance=..2.3] unless entity @e[type=marker,tag=tree_save_marker,tag=tree_safe,predicate=bs.id:suid_equal,distance=..2.3] if score @s deathTime > green deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color":"green"}]
+execute at @s unless entity @e[type=marker,tag=tree_save_marker,tag=tree_connected,predicate=bs.id:suid_equal,distance=..2.3] unless entity @e[type=marker,tag=tree_save_marker,tag=tree_safe,predicate=bs.id:suid_equal,distance=..2.3] if score @s deathTime > red deathTime if score @s deathTime <= green deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color": "yellow"}]
+execute at @s unless entity @e[type=marker,tag=tree_save_marker,tag=tree_connected,predicate=bs.id:suid_equal,distance=..2.3] unless entity @e[type=marker,tag=tree_save_marker,tag=tree_safe,predicate=bs.id:suid_equal,distance=..2.3] if score @s deathTime <= red deathTime run title @s actionbar [{"score":{"objective":"deathTime","name":"@s"},"color":"red"}]
 
 #clear action bar when player is close to log
 execute at @s if entity @e[type=marker,tag=tree_save_marker,tag=tree_connected,predicate=bs.id:suid_equal,distance=..2.3] run title @s actionbar ""
+execute at @s if entity @e[type=marker,tag=tree_save_marker,tag=tree_safe,predicate=bs.id:suid_equal,distance=..2.3] run title @s actionbar ""

@@ -32,7 +32,7 @@ function tree:tick:
     #detect if player triggers get_team_id
     execute as @a if score @s get_team_id >= #1 numbers at @s run function tree:.utils/teams/get_team_id
 
-    #set tps for updating log charges
+    #set tps for updating log changes
     execute if score tps_Time Time > Set_tps Time run scoreboard players set tps_Time Time 0
     execute if score tps_Time Time <= Set_tps Time run scoreboard players add tps_Time Time 1
     

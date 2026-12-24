@@ -2,15 +2,18 @@
 Bugs
     can place the barrier when in start mode // set gamemode to adventure
     saplings only places markers directly up will not work for big oak trees
-    placeing a log thats not connected and then connecting it dosen't work
+
 
 
 todo
     add nether heart spawning
+    add the end
+    
 
 
 done
     ✓ add dev settings menu with dialog box and test heart buttons
+    ✓ placeing a log thats not connected and then connecting it dosen't work
     ✓ finish teams https://www.youtube.com/watch?v=R4rCHplNkEw.
     ✓ detect saplings
     ✓ breaking a log dosen't drop tree log
