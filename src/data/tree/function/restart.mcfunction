@@ -7,6 +7,7 @@ execute at @e[type=block_display] run setblock ~ ~ ~ air
 kill @e[type=block_display]
 scoreboard players reset *
 function tree:.utils/scoreboard_setup
+function tree:.utils/team_setup
 team leave @a
 advancement revoke @a everything
 clear @a minecraft:poisonous_potato[custom_model_data={strings:["settings"]}]

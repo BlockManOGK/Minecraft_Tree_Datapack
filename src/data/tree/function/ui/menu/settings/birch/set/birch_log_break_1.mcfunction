@@ -1,3 +1,0 @@
-
-scoreboard players set birch_log_break log_break 1
-function tree:ui/menu/settings/birch/log_break/open
