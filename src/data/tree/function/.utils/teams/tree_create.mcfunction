@@ -10,9 +10,6 @@ scoreboard players enable @s get_team_id
 
 clear @s
 
-# give player settings item based on tree team
-$item replace entity @s hotbar.8 with poisonous_potato[minecraft:item_name="settings",custom_data={ui:$(ui)b},minecraft:custom_model_data={strings:["settings"]},food={nutrition:0,saturation:0,eat_seconds:111111111}]
-
 # create tree at player location
 execute align xyz positioned ~.5 ~ ~.5 run tp @s ~ ~1 ~
 $place feature $(tree)
